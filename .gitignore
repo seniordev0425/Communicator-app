@@ -1,0 +1,31 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.vs/
+
+# Logs / env
+*.log
+.env
+.env.*
+!.env.example
+
+# Frontend (Vite / Node)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+
+# Backend (.NET)
+backend/bin/
+backend/obj/
+backend/obj-temp/
+backend/TestResults/
+backend/**/bin/
+backend/**/obj/
+
+# Build artifacts
+*.user
+*.suo
+*.cache
